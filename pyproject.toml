@@ -18,6 +18,8 @@ files = [
     "scripts/sync_issue.py",
     "scripts/check_action.py",
     "scripts/roadmap_progress.py",
+    "scripts/sync_readme.py",
+    "scripts/lock_dev_requirements.py",
     "tests/test_validate_inputs.py",
     "tests/test_render_report.py",
     "tests/test_sync_issue.py",
